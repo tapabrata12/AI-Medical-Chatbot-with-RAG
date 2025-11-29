@@ -1,0 +1,39 @@
+# Python / envs
+.venv/
+env/
+venv/
+ENV/
+
+# Ignore model directories and locks
+backend/model/models--BAAI--bge-large-en-v1.5
+backend/model/xet/
+backend/model/.locks/
+
+# KEEP vectorstore/data (small + needed)
+# backend/src/vectorstore/
+# backend/src/data/
+
+# Large model weights
+*.bin
+*.pth
+*.pt
+*.h5
+*.gguf
+*.ckpt
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Env vars
+.env
+
+# IDE / system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
