@@ -71,7 +71,7 @@ AI-Medical-Chatbot-with-RAG/
 
 ### **1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR-USERNAME/AI-Medical-Chatbot-with-RAG.git
+git clone https://github.com/tapabrata12/AI-Medical-Chatbot-with-RAG.git
 cd AI-Medical-Chatbot-with-RAG
 ````
 
